@@ -1,0 +1,63 @@
+{
+  "users": [
+    {
+      "id": "5e7d",
+      "username": "Raihan",
+      "email": "raihan@gmail.com",
+      "password": "Raihan123"
+    },
+    {
+      "id": "cc29",
+      "username": "Razik",
+      "email": "Razik@gmail.com",
+      "password": "razik123"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "402c",
+      "exerciseName": "Bench Press",
+      "sets": 3,
+      "reps": 10,
+      "category": "Chest",
+      "date": "2025-11-06",
+      "userId": "5e7d"
+    },
+    {
+      "id": "cec5",
+      "exerciseName": "Squats",
+      "sets": 3,
+      "reps": 12,
+      "category": "Legs",
+      "date": "2025-11-07",
+      "userId": "5e7d"
+    },
+    {
+      "id": "7127",
+      "exerciseName": "Treadmill Run",
+      "sets": 3,
+      "reps": 12,
+      "category": "Cardio",
+      "date": "2025-11-01",
+      "userId": "5e7d"
+    },
+    {
+      "id": "4a20",
+      "exerciseName": "Decline Bench Press",
+      "sets": 3,
+      "reps": 12,
+      "category": "Chest",
+      "date": "2025-11-06",
+      "userId": "5e7d"
+    },
+    {
+      "id": "538c",
+      "exerciseName": "Leg Press",
+      "sets": 3,
+      "reps": 12,
+      "category": "Legs",
+      "date": "2025-11-06",
+      "userId": "5e7d"
+    }
+  ]
+}
