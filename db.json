@@ -33,15 +33,6 @@
       "userId": "5e7d"
     },
     {
-      "id": "7127",
-      "exerciseName": "Treadmill Run",
-      "sets": 3,
-      "reps": 12,
-      "category": "Cardio",
-      "date": "2025-11-01",
-      "userId": "5e7d"
-    },
-    {
       "id": "4a20",
       "exerciseName": "Decline Bench Press",
       "sets": 3,
@@ -51,12 +42,30 @@
       "userId": "5e7d"
     },
     {
-      "id": "538c",
-      "exerciseName": "Leg Press",
+      "id": "26cf",
+      "exerciseName": "Bench Press",
       "sets": 3,
       "reps": 12,
-      "category": "Legs",
-      "date": "2025-11-06",
+      "category": "Chest",
+      "date": "2025-11-08",
+      "userId": "5e7d"
+    },
+    {
+      "id": "667b",
+      "exerciseName": "Bench Press",
+      "sets": 3,
+      "reps": 12,
+      "category": "Chest",
+      "date": "2025-11-21",
+      "userId": "5e7d"
+    },
+    {
+      "id": "3c94",
+      "exerciseName": "Treadmill Run",
+      "sets": 3,
+      "reps": 12,
+      "category": "Cardio",
+      "date": "2025-11-21",
       "userId": "5e7d"
     }
   ]
