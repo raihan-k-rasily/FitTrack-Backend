@@ -15,15 +15,6 @@
   ],
   "exercises": [
     {
-      "id": "402c",
-      "exerciseName": "Bench Press",
-      "sets": 3,
-      "reps": 10,
-      "category": "Chest",
-      "date": "2025-11-06",
-      "userId": "5e7d"
-    },
-    {
       "id": "cec5",
       "exerciseName": "Squats",
       "sets": 3,
